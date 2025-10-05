@@ -1,0 +1,13 @@
+{
+  "name": "trade-ingestion",
+  "version": "1.0.0",
+  "description": "Publish trades to Kafka",
+  "main": "publish_trades.js",
+  "scripts": {
+    "start": "node publish_trades.js"
+  },
+  "dependencies": {
+    "csv-parser": "^3.0.0",
+    "kafkajs": "^2.2.4"
+  }
+}
